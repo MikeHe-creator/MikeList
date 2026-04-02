@@ -1,0 +1,20 @@
+# 编译产物
+cmake-build-*/
+build/
+bin/
+
+# 巨大的安装包资源（不建议传源码库，建议传 Release）
+*.zip
+*.exe
+*.pck
+*.7z
+
+# IDE 相关
+.idea/
+.vscode/
+*.user
+
+# 系统相关
+.DS_Store
+Thumbs.db
+

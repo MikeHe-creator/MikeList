@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=MikeList
+# 这里的路径必须指向我们新修正的绝对路径
+Exec=/opt/MikeList/bin/untitled
+# 只要图片在 /usr/share/icons 下，这里直接写名字即可
+Icon=MikeList
+Terminal=false
+Categories=Utility;Application;

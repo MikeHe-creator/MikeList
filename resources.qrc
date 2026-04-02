@@ -1,0 +1,15 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+    <qresource prefix="/">
+        <file>APP_resources/icons/excel.png</file>
+    </qresource>
+    <qresource prefix="/">
+        <file>APP_resources/icons/cogwheel.png</file>
+    </qresource>
+    <qresource prefix="/">
+        <file>APP_resources/animeList_default.jpeg</file>
+    </qresource>
+    <qresource prefix="/">
+        <file>APP_resources/icons/arrow-down.png</file>
+    </qresource>
+</RCC>
